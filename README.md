@@ -6,12 +6,14 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/JatinxKumar/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/JatinxKumar/DSA-Practice/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/JatinxKumar/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/JatinxKumar/DSA-Practice/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/JatinxKumar/DSA-Practice/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -30,4 +32,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/JatinxKumar/DSA-Practice/tree/master/0062-unique-paths) |
+## Matrix
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
