@@ -14,6 +14,7 @@
 | [0055-jump-game](https://github.com/JatinxKumar/DSA-Practice/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/JatinxKumar/DSA-Practice/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/JatinxKumar/DSA-Practice/tree/master/0070-climbing-stairs) |
 ## Greedy
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/JatinxKumar/DSA-Practice/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/JatinxKumar/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [2413-smallest-even-multiple](https://github.com/JatinxKumar/DSA-Practice/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
 |  |
@@ -36,4 +38,8 @@
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/JatinxKumar/DSA-Practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
