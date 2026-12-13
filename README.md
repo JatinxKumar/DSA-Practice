@@ -7,6 +7,7 @@
 | [0045-jump-game-ii](https://github.com/JatinxKumar/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/JatinxKumar/DSA-Practice/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/JatinxKumar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -42,4 +43,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/JatinxKumar/DSA-Practice/tree/master/0070-climbing-stairs) |
+## String
+|  |
+| ------- |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/JatinxKumar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 <!---LeetCode Topics End-->
