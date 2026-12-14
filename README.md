@@ -16,6 +16,7 @@
 | [0062-unique-paths](https://github.com/JatinxKumar/DSA-Practice/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/JatinxKumar/DSA-Practice/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/JatinxKumar/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0516-longest-palindromic-subsequence](https://github.com/JatinxKumar/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -46,5 +47,6 @@
 ## String
 |  |
 | ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/JatinxKumar/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/JatinxKumar/DSA-Practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 <!---LeetCode Topics End-->
